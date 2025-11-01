@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NC Fitness - Gym</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">NC <span>Fitness</span></div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="auth">
+        <a class="btn-outline" href="login.html">Login</a>
+        <a class="btn" href="register.html">Register</a>
+      </div>
+      <button class="nav-toggle" aria-label="toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <h1>ابدأ رحلتك نحو اللياقة</h1>
+      <p>برامج تدريب شخصية، مدربين محترفين، وأجواء تحفيزية.</p>
+      <div class="hero-cta">
+        <a class="btn" href="register.html">انضم الآن</a>
+        <a class="btn-outline" href="#services">المزيد</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="about" class="about">
+      <h2>عن الجيم</h2>
+      <p>نحن نوفّر بيئة تدريبية متكاملة مع مدربين مؤهلين وبرامج تتناسب مع جميع المستويات.</p>
+    </section>
+
+    <section id="services" class="services">
+      <h2>خدماتنا</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>تدريب شخصي</h3>
+          <p>جلسات مع مدرب خاص لتعزيز نتائجك بأمان.</p>
+        </article>
+        <article class="card">
+          <h3>تمارين قوة</h3>
+          <p>معدات متقدّمة ومساحة واسعة لتمارين القوة.</p>
+        </article>
+        <article class="card">
+          <h3>صفوف جماعية</h3>
+          <p>حصة كروس فيت، يوغا، وزومبا.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="trainers" class="trainers">
+      <h2>المدربون</h2>
+      <div class="trainers-grid">
+        <div class="trainer">
+          <div class="avatar"></div>
+          <h4>أحمد</h4>
+          <p>مدرب قوة وخبرة 5 سنوات</p>
+        </div>
+        <div class="trainer">
+          <div class="avatar"></div>
+          <h4>سارة</h4>
+          <p>مدربة لياقة ووصفات غذائية</p>
+        </div>
+        <div class="trainer">
+          <div class="avatar"></div>
+          <h4>محمود</h4>
+          <p>تدريب شخصي وتحفيز</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>اتصل بنا</h2>
+      <form class="contact-form" action="#" method="post">
+        <input type="text" name="name" placeholder="الاسم" required />
+        <input type="email" name="email" placeholder="البريد الإلكتروني" required />
+        <textarea name="message" rows="4" placeholder="رسالتك"></textarea>
+        <button class="btn" type="submit">أرسل</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 NC Fitness. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // بسيط: فتح وغلق القائمة في الشاشات الصغيرة
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
